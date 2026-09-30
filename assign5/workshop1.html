@@ -1,0 +1,51 @@
+<!--
+ CSCI 6433 - Assignment 5
+ Sep 26, 2026
+ Mina Carbajal
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GET Workshop Registration</title>
+</head>
+    <body>
+
+        <form action="http://localhost/assign5/workshop1.php" method="get">
+            <h2>Welcome to the Workshop 1 Registration Form!</h2>
+            <hr>
+            
+            <table>
+                <tbody>
+                        <tr>
+                            <td>First Name:</td>
+                            <td><input type="text" name="fName" size="30"></td>
+                        </tr>
+                        <tr>
+                            <td>Last Name   :</td>
+                            <td><input type="text" name="lName" size="30"></td>
+                        </tr>
+                        <tr>
+                            <td>Email Address:</td>
+                            <td><input type="text" name="email" size="30"></td>
+                        </tr>
+                        <tr>
+                            <td>Phone Number:</td>
+                            <td><input type="text" name="phone" size="10"></td>
+                        </tr>
+                        <tr>
+                            <td>Number of people in the group:</td>
+                            <td><input type="text" name="groupNum" size="3"></td>
+                        </tr>
+                        <tr>
+                            <td>Registration fee per person ($):</td>
+                            <td><input type="text" name="fee" size="10" step="0.01"></td>
+                        </tr>
+                    </tbody>
+            </table>
+
+            <p><input type="submit" value="Submit"></p>
+
+        </form>
+
+    </body>
+</html>
