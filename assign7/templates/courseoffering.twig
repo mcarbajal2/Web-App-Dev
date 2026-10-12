@@ -1,0 +1,24 @@
+<!--
+ CSCI 6433 - Assignment 7
+ Oct 17, 2026
+ Mina Carbajal
+-->
+    <!-- templates/index.twig -->
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>{{ page_title }}</title>
+    </head>
+    <body>
+    <h1>CSIT Fall2026 Course Offering:</h1>
+    {% for faculty in faculties %}
+        <h2>Courses taught by {{ faculty.name }}:</h2>
+        <ul>
+            {% for course in faculty.courses %}
+                <li>{{ course.class }} {{ course.time }}</li>
+            {% endfor %}
+        </ul>
+    {% endfor %}
+    </body>
+    </html>
+    

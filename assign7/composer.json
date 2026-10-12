@@ -1,0 +1,12 @@
+{
+    "config": {
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        }
+    },
+    "require": {
+        "twig/twig": "3.8.0"
+    }
+}
