@@ -1,0 +1,41 @@
+<!--
+ CSCI 6433 - Assignment 8
+ Oct 24, 2026
+ Mina Carbajal
+-->
+<!-- templates/index.twig -->
+<!DOCTYPE html>
+<html>
+<head> 
+    <title>CSIT Course Offering</title> 
+    <style> 
+        h1, form { 
+            text-align: center; 
+        } 
+        table, td, th { 
+            border: 3px solid red; 
+            border-collapse: collapse; 
+            font-size: 30px; 
+            margin: auto; 
+        } 
+    </style>
+</head>
+<body>
+    <h1>CSIT Course Offering</h1>
+    <table>
+        <tr>
+            <th>Class Section</th>
+            <th>Instructor</th>
+            <th>Time</th>
+        </tr>
+        {% for row in courses %}
+            <tr>
+                <td>{{ row.section }}</td>
+                <td>{{ row.instructor }}</td>
+                <td>{{ row.time }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
+    
