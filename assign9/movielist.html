@@ -1,0 +1,61 @@
+<!--
+ CSCI 6433 - Assignment 9
+ Nov 19, 2026
+ Mina Carbajal
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Watchlist</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 40px;
+      background-color: #f4f4f9;
+    }
+    .movie-card {
+      background: white;
+      padding: 12px 18px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    .top-pick {
+      border-left: 5px solid #28a745;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Movie Watchlist</h1>
+  <div id="movie-container"></div>
+  <script>
+    const movies = [
+      { title: "Inception", rating: 8.8, watched: true },
+      { title: "The Matrix", rating: 8.7, watched: false },
+      { title: "Interstellar", rating: 8.6, watched: false },
+      { title: "The Room", rating: 3.7, watched: false },
+      { title: "Spirited Away", rating: 8.6, watched: false }
+    ];
+    const container = document.getElementById("movie-container");
+    for (const movie of movies) {
+      const card = document.createElement("div");
+      card.classList.add("movie-card");
+      let status = "";
+      if (movie.watched) {
+        status = "✅ Watched";
+      } else {
+        status = "⏳ On Watchlist";
+      }
+      let topPick = "";
+      if (movie.rating >= 8.0) {
+        card.classList.add("top-pick");
+        topPick = " ⭐ [Top Pick!]";
+      }
+      card.innerHTML = "<b>" + movie.title + "</b> — Rating: " + movie.rating + topPick + "<br>" + status;
+      container.appendChild(card);
+    }
+  </script>
+</body>
+</html>
